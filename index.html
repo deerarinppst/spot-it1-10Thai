@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#eaf8ff">
+  <title>Spot It! ตัวเลขไทย</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="game-header">
+      <div>
+        <p class="eyebrow">เกมฝึกสังเกตสำหรับเด็ก</p>
+        <h1>Spot It! <span>ตัวเลขไทย</span></h1>
+      </div>
+      <button id="soundButton" class="icon-button" type="button" aria-pressed="true" aria-label="ปิดเสียง">🔊 <span>เสียง</span></button>
+    </header>
+
+    <section class="scoreboard" aria-label="สถานะเกม">
+      <div class="score-card"><span>⭐ คะแนน</span><strong id="score">0</strong></div>
+      <div id="message" class="message" role="status" aria-live="polite">หาเลขที่เหมือนกัน!</div>
+      <div class="score-card"><span>🎯 ข้อที่เล่น</span><strong id="rounds">0 / 50</strong></div>
+    </section>
+
+    <section id="cards" class="cards" aria-label="การ์ดตัวเลขสองใบ">
+      <div id="cardLeft" class="number-card" aria-label="วงกลมด้านซ้าย"></div>
+      <div id="cardRight" class="number-card" aria-label="วงกลมด้านขวา"></div>
+    </section>
+
+    <div class="controls">
+      <button id="newGameButton" class="new-game-button" type="button">↻ เริ่มเกมใหม่</button>
+    </div>
+    <p class="hint">แตะตัวเลขที่มีอยู่ในวงกลมทั้งสองวง</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
